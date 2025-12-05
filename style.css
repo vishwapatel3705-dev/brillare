@@ -1,0 +1,131 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: "Montserrat", sans-serif;
+}
+header{
+    height: 15vh;
+    padding: 0px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: lightpink; */
+}
+header i{
+    color: black;
+    letter-spacing: 25px;
+}
+#pg1{
+    width: 100%;
+    height: 100vh;
+    background-image: url(./billare/asset\ 6.jpeg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 0px 140px;
+}
+.box{
+    border: 1px solid gray;
+    width: 175px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 3px;
+}
+.box img{
+    width: 100%;
+}
+.box p{
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: gray;
+}
+.qty{
+    display: flex;
+    gap: 5px;
+}
+.qty input{
+    width: 35px;
+    height: 35px;
+}
+.grey{
+    color: grey;
+}
+.qty button{
+    background-color: black;
+    color:white;
+    width: 100px;
+}
+footer{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    color: grey;
+    padding: 55px;
+}
+#aboutus{
+    height: 100%;
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+#explore{
+    height: 100%;
+    width: 20%;
+}
+#address{
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    /* background-color: rosybrown; */
+}
+footer p{
+    word-spacing: 3px;
+    letter-spacing: 1px;
+    line-height: 20px;
+}
+footer li{
+    margin-top: 7px;
+}
+.footer_head{
+    font-size: larger;
+    position: relative;
+}
+.footer_head::before{
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 50px;
+    height: 1px;
+    background-color: grey;
+}
+#social_media{
+    display: flex;
+    gap: 15px;
+}
+#social_media i{
+    color: black;
+    font-size: larger;
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 7px;
+}

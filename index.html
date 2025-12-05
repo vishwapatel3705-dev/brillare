@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script>
+      window.onload = function () {
+        let numInputs = document.getElementsByClassName("num");
+        for (let i = 0; i < numInputs.length; i++) {
+          numInputs[i].value = "0"; // Set default value to "0"
+        }
+      };
+      document.getElementsByClassName("num").defaultValue = "1";
+    </script>
+  </head>
+  <body>
+    <header>
+      <div><img src="./svgtopng/asset 41.png" alt="" width="300px" /></div>
+      <div>
+        <ul style="display: flex; gap: 50px">
+          <li>HAIRCARE</li>
+          <li>SKINCARE</li>
+          <li>BODYCARE</li>
+          <li>EXPLORE</li>
+          <li>BRAND</li>
+        </ul>
+      </div>
+      <div>
+        <a href="#"><i class="fas fa-search"></i></a>
+        <a href="#"><i class="fas fa-user"></i></a>
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-truck"></i></a>
+      </div>
+    </header>
+    <div id="pg1"></div>
+    <div>
+      <p style="text-align: center">
+        Add any 3 products >> Click on add to cart button >> Discount will
+        applied automatically (Edit products in <br />
+        bundle at bottom of the page)
+      </p>
+    </div>
+    <main>
+      <div class="box">
+        <img src="./billare/asset 7.jpeg" alt="" /><br />
+        <p>10% Vitamin C Face Serum for Bright, Glowing Skin</p>
+        <p class="grey">₹895.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 8.jpeg" alt="" /><br />
+        <p>Onion & Bakuchiol Oil Shots For Hair Fall Reduction</p>
+        <p class="grey">₹895.00</p>
+        <div class="qty">
+          <input
+            type="number"
+            value="1"
+            min="1"
+            max="10"
+            maximum-allowed-quantity-initial="10"
+            class="num"
+            step="1"
+          />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 9.jpeg" alt="" /><br />
+        <p>Terabond Shampoo For Smooth, Manageable Hair</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 10.jpeg" alt="" /><br />
+        <p>Caffeine & Phytopeptide Scalp Serum with Redensyl for Hair Growth</p>
+        <p class="grey">₹995.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 11.jpeg" alt="" /><br />
+        <p>Argan & Phytolipid Oil Shots For Dry, Frizzy Hair</p>
+        <p class="grey">₹895.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 12.jpeg" alt="" /><br />
+        <p>2% Salicylic and 10% Lactic Acid Face Wash for acne prone skin</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 13.jpeg" alt="" /><br />
+        <p>100% Rosemary Essential Oil for Hair Growth</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 14.jpeg" alt="" /><br />
+        <p>10% Niacinamide Face Serum for Smooth, Glowing Skin</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 15.jpeg" alt="" /><br />
+        <p>Rosemary Hair Oil for Hair Growth</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 16.jpeg" alt="" /><br />
+        <p>2% Salicylic Acid Face Serum for Acne-Prone Skin</p>
+        <p class="grey">₹795.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 17.jpeg" alt="" /><br />
+        <p>AHA BHA Exfoliating Face Peeling Solution</p>
+        <p class="grey">₹795.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 18.jpeg" alt="" /><br />
+        <p>2% Hyaluronic Acid Face Serum For youthful Skin</p>
+        <p class="grey">₹795.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 19.jpeg" alt="" /><br />
+        <p>Vitamin C Liquid Moisturizer for bright, glowing skin</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 20.jpeg" alt="" /><br />
+        <p>Caffeine Shampoo For Reducing Hair Loss and Breakage</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 21.jpeg" alt="" /><br />
+        <p>Salicylic Acid Liquid Moisturiser for oily, acne prone skin</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 22.jpeg" alt="" /><br />
+        <p>Pure Almond Oil</p>
+        <p class="grey">₹795.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 23.jpeg" alt="" /><br />
+        <p>Tea Tree & Salicylic Oil Shots For Dandruff Control</p>
+        <p class="grey">₹895.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 24.jpeg" alt="" /><br />
+        <p>Lactylate Shampoo To Reduce Dandruff</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 25.jpeg" alt="" /><br />
+        <p>Lactylate & Piroctone Olamine Scalp Serum for Dandruff Control</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 26.jpeg" alt="" /><br />
+        <p>Salicylic Acid & Lactic Acid Body Wash for Acne-Prone Skin</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 27.jpeg" alt="" /><br />
+        <p>Argan Hair Oil for Dry, Frizzy Hair</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 28.jpeg" alt="" /><br />
+        <p>Onion Hair Oil for Hair Fall Reduction</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 29.jpeg" alt="" /><br />
+        <p>Ceramide Hair Perfume Hope</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 30.jpeg" alt="" /><br />
+        <p>Ceramide Hair Perfume Joy</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 31.jpeg" alt="" /><br />
+        <p>1% Salicylic Acid Body Lotion for Acne-Prone Skin</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 32.jpeg" alt="" /><br />
+        <p>Ceramide Hair Perfume Relax</p>
+        <p class="grey">₹695.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 33.jpeg" alt="" /><br />
+        <p>Tea Tree Hair Oil for Dandruff Control</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 34.jpeg" alt="" /><br />
+        <p>Pure Coconut Oil</p>
+        <p class="grey">₹595.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 35.jpeg" alt="" /><br />
+        <p>Pure Castor Oil</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 36.jpeg" alt="" /><br />
+        <p>Pure Sesame Oil</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 37.jpeg" alt="" /><br />
+        <p>Neem Powder Face Wash For Acne Prone Skin, 30g</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 38.jpeg" alt="" /><br />
+        <p>Rose Powder Face Wash For Youthful Skin 30g</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 39.jpeg" alt="" /><br />
+        <p>Vitamin C Powder Face Wash For Bright, Glowing Skin, 30g</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+      <div class="box">
+        <img src="./billare/asset 40.jpeg" alt="" /><br />
+        <p>Mahabhringraj Oil 50 ml</p>
+        <p class="grey">₹495.00</p>
+        <div class="qty">
+          <input type="number" class="num" />
+          <button>Add</button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div id="aboutus">
+        <p class="footer_head">ABOUT US</p>
+        <img src="./svgtopng/asset 41.png" alt="" width="150px" />
+        <b style="color: black"
+          >At Brillare, we believe in the power of superior ingredients to
+          deliver <br />
+          exceptional results.</b
+        >
+        <p>
+          Our products are crafted with the finest natural, high-performance
+          ingredients, <br />meticulously selected to ensure purity, potency,
+          and effectiveness. We are <br />committed to providing solutions that
+          are free from harmful chemicals, <br />addressing your hair and skin
+          concerns with safe, long-lasting benefits. <br /><br />
+          Experience the difference with Brillare—where better ingredients truly
+          mean <br />better results.
+        </p>
+        <p class="footer_head">FOLLOW US</p>
+        <div id="social_media">
+          <i class="ri-facebook-fill"></i>
+          <i class="ri-instagram-line"></i>
+          <i class="ri-linkedin-fill"></i>
+          <i class="ri-youtube-fill"></i>
+        </div>
+        <small style="margin-top: 130px"
+          >© 2024, Brillare. All rights reserved.<br />
+          Powered by Shopify</small
+        >
+      </div>
+      <div id="explore">
+        <p class="footer_head">EXPLORE</p>
+        <ul style="margin-top: 25px">
+          <li>All Products</li>
+          <li>Hair Care Products</li>
+          <li>Skin Care Products</li>
+          <li>Body Care Products</li>
+          <li>Our Story</li>
+          <li>ECOCERT Certifed</li>
+          <li>Loyalty Rewards</li>
+          <li>Corporate Gifting</li>
+          <li>Reviews</li>
+          <li>Blogs</li>
+          <li>Affiliate</li>
+          <li>Terms of Service</li>
+          <li>Shipping Policy</li>
+          <li>Replacement Policy</li>
+          <li>Privacy Policy</li>
+          <li>Cookie Policy</li>
+          <li>Sitemap</li>
+        </ul>
+      </div>
+      <div id="address">
+        <p class="footer_head">ADDRESS</p>
+        <p>
+          Brillare Science Pvt. Ltd.
+          <br />D-1306-1313, Swati Clover, <br />Near Shilaj Circle,
+          <br />Sardar Patel Ring Road, <br />Ahmedabad - 380054, Gujarat,
+          India.
+        </p>
+        <p class="footer_head">PHONE</p>
+        <p>+919512333000</p>
+        <p class="footer_head">EMAIL</p>
+        <p>customercare@brillarescience.com</p>
+      </div>
+    </footer>
+  </body>
+</html>
